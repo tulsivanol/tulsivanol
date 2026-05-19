@@ -61,7 +61,7 @@ Currently working on industrial edge platforms involving:
 ### 📫 Connect With Me
 
 - Email: tulsivanol@gmail.com  
-- LinkedIn: (LinkedIn.com)[https://linkedin.com/in/tulsi-vanol-b1a4301a0]
+- LinkedIn: https://linkedin.com/in/tulsi-vanol-b1a4301a0
 
 ---
 
