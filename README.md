@@ -27,12 +27,12 @@ I work mainly with **Java, Spring Boot, Kubernetes, Docker, AWS**, and real-time
 | Role | Company | Period |
 |------|---------|--------|
 | Software Developer | [Realize Manufacturing](https://www.linkedin.com/company/realize-manufacturing-inc/) | Jan 2025 – Present |
-| Production Associate | Honda of Canada Mfg. | Apr 2024 – Sep 2024 |
+| Production Associate | [Honda of Canada Mfg.](https://www.linkedin.com/company/honda-of-canada-mfg) | Apr 2024 – Sep 2024 |
 | Senior Software Engineer *(via Bacancy)* | [Izuma Networks](https://www.linkedin.com/company/izuma-networks/) | Apr 2022 – Jul 2024 |
-| Android Developer | ManekTech | May 2021 – Jun 2023 |
-| Senior Software Developer *(PT)* | D9ithub | May 2021 – Sep 2023 |
-| Senior Software Developer | D9ithub | Jan 2019 – Apr 2021 |
-| Android Consultant | Encora Inc. | Feb 2021 – Sep 2021 |
+| Android Developer | [ManekTech](https://www.linkedin.com/company/manektech) | May 2021 – Jun 2023 |
+| Senior Software Developer *(PT)* | [D9ithub](https://www.linkedin.com/company/d9ithub/posts/?feedView=all) | May 2021 – Sep 2023 |
+| Senior Software Developer | [D9ithub](https://www.linkedin.com/company/d9ithub/posts/?feedView=all) | Jan 2019 – Apr 2021 |
+| Android Consultant | [Encora Inc.](https://www.linkedin.com/company/encorainc) | Feb 2021 – Sep 2021 |
 
 *Concurrent roles (disclosed): ManekTech + Izuma (Apr 2022 – Jun 2023); D9ithub part-time while at ManekTech.*
 
