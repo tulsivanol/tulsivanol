@@ -1,70 +1,90 @@
-<h1 align="center">Hi 👋, I'm Tulsi Vanol</h1>
+# Hi, I'm Tulsi Vanol
 
-<h3 align="center">
-Backend & Platform Engineer | Cloud • Edge Computing • Distributed Systems • Kubernetes • AWS
-</h3>
+### Backend & Infrastructure Engineer | Java · Spring Boot · Kubernetes · AWS · Edge & IoT
+
+📍 Ontario, Canada · Open to backend, platform, and infrastructure roles (Canada · Remote)
 
 ---
 
-### 🚀 About Me
+## About me
 
-I am a Software Engineer with 5 years of experience building:
+Software engineer with **5+ years** of experience building:
+
 - Cloud-native backend systems  
-- Edge computing platforms  
-- Distributed IoT and industrial systems  
-- Secure device communication infrastructures  
+- Edge computing and industrial IoT platforms  
+- Distributed device communication and OTA update infrastructure  
 
-I specialize in designing scalable systems using:
-**Java, Spring Boot, Kubernetes, Docker, AWS, and real-time communication systems**
+I work mainly with **Java, Spring Boot, Kubernetes, Docker, AWS**, and real-time **WebSocket** systems connecting cloud and edge.
 
-Currently working on industrial edge platforms involving:
-- Linux-based gateways  
-- WebSocket-based device communication  
-- OTA update systems  
-- Cloud-integrated backend services  
+**Currently:** Software Developer at **Realize Manufacturing** — Spring Boot backends, Linux gateways, OTA pipelines, and secure cloud-to-edge communication for manufacturing systems.
+
+**Previously:** Senior Software Engineer at **Izuma Networks** (full-time client engagement via **Bacancy Technology**) — IoT/edge microservices, CI/CD, and Kubernetes-based deployments.
 
 ---
 
-### 🧠 Core Expertise
+## Experience
 
-- Cloud-Native Backend Systems
-- Distributed Systems Architecture
-- Edge Computing & IoT Platforms
-- Microservices & REST APIs
-- Kubernetes & Containerization
-- AWS Cloud Infrastructure
-- Secure Device Communication
-- OTA Update Systems
+| Role | Company | Period |
+|------|---------|--------|
+| Software Developer | [Realize Manufacturing](https://www.linkedin.com/company/realize-manufacturing-inc/) | Jan 2025 – Present |
+| Production Associate | Honda of Canada Mfg. | Apr 2024 – Sep 2024 |
+| Senior Software Engineer *(via Bacancy)* | [Izuma Networks](https://www.linkedin.com/company/izuma-networks/) | Apr 2022 – Jul 2024 |
+| Android Developer | ManekTech | May 2021 – Jun 2023 |
+| Senior Software Developer *(PT)* | D9ithub | May 2021 – Sep 2023 |
+| Senior Software Developer | D9ithub | Jan 2019 – Apr 2021 |
+| Android Consultant | Encora Inc. | Feb 2021 – Sep 2021 |
+
+*Concurrent roles (disclosed): ManekTech + Izuma (Apr 2022 – Jun 2023); D9ithub part-time while at ManekTech.*
 
 ---
 
-### ⚙️ Tech Stack
+## Core focus
 
-**Backend:** Java, Spring Boot, Microservices, REST APIs  
+- Backend & distributed systems architecture  
+- Cloud-native systems (AWS, Kubernetes, microservices)  
+- Edge computing, gateways, and IoT infrastructure  
+- Secure device communication & OTA update systems  
+- CI/CD (Jenkins, Docker, containerized deployments)
+
+---
+
+## Tech stack
+
+**Backend:** Java, Spring Boot, REST APIs, Microservices  
 **Cloud:** AWS (EC2, S3, RDS, Lambda)  
-**DevOps:** Docker, Kubernetes, CI/CD, Jenkins  
-**Systems:** Linux, Distributed Systems, Edge Computing  
-**Mobile:** Android (Kotlin, MVVM)  
+**DevOps:** Docker, Kubernetes, Jenkins, CI/CD  
+**Systems:** Linux, Distributed Systems, Edge Computing, WebSocket  
 **Databases:** MySQL, PostgreSQL, MongoDB  
+**Also used:** Kotlin, Android, Vue.js *(industrial / mobile UIs where needed)*
 
 ---
 
-### 📌 What I'm Working On
+## Featured projects
 
-- Industrial Edge Gateway Systems  
-- Secure Cloud-to-Device Communication  
-- OTA Update Infrastructure for Distributed Devices  
-- Scalable Backend Systems for IoT Platforms  
+> Pin these on your profile when repos have a solid README.
 
----
+| Project | Description |
+|---------|-------------|
+| [serverless-aws-api](https://github.com/tulsivanol/serverless-aws-api) | Serverless API on AWS |
+| [serverless-aws-client](https://github.com/tulsivanol/serverless-aws-client) | Client for serverless AWS stack |
+| [Continuous-Delivery-Github-Actions-](https://github.com/tulsivanol/Continuous-Delivery-Github-Actions-) | CI/CD with GitHub Actions |
 
-### 📫 Connect With Me
-
-- Email: tulsivanol@gmail.com  
-- LinkedIn: https://linkedin.com/in/tulsi-vanol-b1a4301a0
+*Building a Spring Boot + edge/OTA showcase repo next — will pin when ready.*
 
 ---
 
-### ⚡ Focus
+## Connect
 
-> Building scalable, secure, and distributed systems that connect cloud and edge environments.
+- **LinkedIn:** [linkedin.com/in/tulsi-vanol](https://www.linkedin.com/in/tulsi-vanol/)
+- **Email:** tulsivanol@gmail.com
+
+---
+
+### Currently working on
+
+- Industrial edge gateways & Linux-based device infrastructure  
+- OTA update systems for distributed edge devices  
+- Secure cloud-to-edge communication (WebSocket)  
+- Spring Boot services for orchestration and telemetry  
+
+> *Building scalable, secure systems that connect cloud and edge environments.*
